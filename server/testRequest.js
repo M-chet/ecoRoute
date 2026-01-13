@@ -1,4 +1,4 @@
-// testRequest.js
+// testRequest.js MADE WITH AI TO TEST
 async function run() {
   const res = await fetch("http://localhost:3000/api/estimate", {
     method: "POST",
